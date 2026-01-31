@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.log
+
+# Data
+data/raw/
+data/full_dataset.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+models/*.pkl
+report/*.pdf
+
